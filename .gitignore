@@ -3,6 +3,13 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Local configuration, source PDFs, and vector database
+.env
+.venv/
+data/
+chroma_db/
+.chroma/
+
 # C extensions
 *.so
 
