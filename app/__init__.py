@@ -1,0 +1,1 @@
+"""Cricket rules RAG application."""
